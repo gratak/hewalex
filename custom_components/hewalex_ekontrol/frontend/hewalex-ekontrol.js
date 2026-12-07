@@ -853,7 +853,7 @@ if (!customElements.get("hewalex-pcco-card")) {
     name: "Hewalex – schemat pompy ciepła",
     description: "Schemat pompy PCCO na żywo: przepływy, temperatury, sprężarka, pompy i alarmy.",
     preview: true,
-    documentationURL: "https://github.com/DodoMkw/hewalex",
+    documentationURL: "https://github.com/gratak/hewalex",
   });
   console.info(`%c HEWALEX-EKONTROL %c ${VERSION} `, "background:#e4572e;color:#fff;font-weight:600", "");
 }

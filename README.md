@@ -1,11 +1,11 @@
 # Hewalex Ekontrol – integracja Home Assistant
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
-[![Validate](https://github.com/DodoMkw/hewalex/actions/workflows/validate.yml/badge.svg)](https://github.com/DodoMkw/hewalex/actions/workflows/validate.yml)
+[![Validate](https://github.com/gratak/hewalex/actions/workflows/validate.yml/badge.svg)](https://github.com/gratak/hewalex/actions/workflows/validate.yml)
 ![Wersja](https://img.shields.io/badge/wersja-0.2.0-blue)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.11%2B-03a9f4)
 
-<!-- TODO: opis projektu -->
+> Fork integracji [DodoMkw/hewalex](https://github.com/DodoMkw/hewalex) z dodanym [dashboardem](#dashboard).
 
 Nieoficjalna integracja, która pobiera dane z pomp ciepła Hewalex (i innych urządzeń podłączonych do modemu **EKO-LAN**) z serwisu **[ekontrol.pl](https://ekontrol.pl)**. Wystarczy login i hasło do Ekontrol. Nie potrzeba żadnego dodatkowego sprzętu.
 
@@ -41,11 +41,11 @@ Integracja została przygotowana i sprawdzona na **pompie ciepła PCCO** (sterow
 
 1. W Home Assistant otwórz **HACS**.
 2. Menu ⋮ w prawym górnym rogu → **Niestandardowe repozytoria**.
-3. Wklej adres `https://github.com/DodoMkw/hewalex`, wybierz kategorię **Integracja** i kliknij **Dodaj**.
+3. Wklej adres `https://github.com/gratak/hewalex`, wybierz kategorię **Integracja** i kliknij **Dodaj**.
 4. Wyszukaj **Hewalex Ekontrol**, kliknij **Pobierz**.
 5. Zrestartuj Home Assistant.
 
-[![Otwórz w HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DodoMkw&repository=hewalex&category=integration)
+[![Otwórz w HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=gratak&repository=hewalex&category=integration)
 
 ### Ręcznie
 
@@ -356,7 +356,7 @@ logger:
     custom_components.hewalex_ekontrol: debug
 ```
 
-Błędy i propozycje zgłaszaj w [Issues](https://github.com/DodoMkw/hewalex/issues). Dołącz logi i model urządzenia (schemat, np. `pg426p04`), ale **usuń z nich login i hasło**.
+Błędy i propozycje zgłaszaj w [Issues](https://github.com/gratak/hewalex/issues). Dołącz logi i model urządzenia (schemat, np. `pg426p04`), ale **usuń z nich login i hasło**.
 
 ## Rozwój i testy
 

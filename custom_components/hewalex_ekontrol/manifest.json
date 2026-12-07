@@ -12,10 +12,10 @@
     "frontend",
     "http"
   ],
-  "documentation": "https://github.com/DodoMkw/hewalex",
+  "documentation": "https://github.com/gratak/hewalex",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/DodoMkw/hewalex/issues",
+  "issue_tracker": "https://github.com/gratak/hewalex/issues",
   "requirements": [],
   "version": "0.2.0"
 }
